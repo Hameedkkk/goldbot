@@ -1,0 +1,39 @@
+mt5:
+  login: 5511263
+  password: "9Wi#2FvTw7"
+  server: "TradeWillGlobal-Server"
+  terminal_path: null
+
+trading:
+  symbol: "XAUUSD"
+  timeframe: "M5"
+  fixed_lot: 0.10
+  max_positions: 1
+  magic_number: 26042026
+  deviation: 20
+
+risk:
+  atr_period: 14
+  atr_sl_multiplier: 1.8
+  atr_tp_multiplier: 2.6
+  min_stop_points: 200
+
+signal:
+  xgb_threshold_buy: 0.58
+  xgb_threshold_sell: 0.42
+  lstm_threshold_buy: 0.57
+  lstm_threshold_sell: 0.43
+  sentiment_abs_filter: 0.12
+  anomaly_max_score: 0.60
+
+data:
+  bars_for_signal: 400
+  bars_for_training: 4000
+  poll_seconds: 20
+
+model:
+  xgb_model_path: "models/xgb_model.json"
+  lstm_model_path: "models/lstm_model.keras"
+  scaler_path: "models/scaler.pkl"
+  anomaly_model_path: "models/anomaly.pkl"
+  sequence_length: 20
